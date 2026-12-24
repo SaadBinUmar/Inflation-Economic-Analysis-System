@@ -8,8 +8,8 @@ This is a two-member group project.
 
 | Member | Name | Registration Number |
 |---|---|---|
-| Member 1 | To be filled | To be filled |
-| Member 2 | To be filled | To be filled |
+| Member 1 | Muskan Dastagir | SP25 – BED - 072 |
+| Member 2 | Saad Bin Umar | SP25 – BED - 083 |
 
 ## Main Features
 - Add, display, update, search, and delete product records.
